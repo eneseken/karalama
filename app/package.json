@@ -1,0 +1,12 @@
+{
+  "name": "karalama",
+  "productName": "Karalama",
+  "version": "1.0.0",
+  "description": "El yazısıyla notlar: masaüstü kartı ve kısayolla açılan not penceresi",
+  "private": true,
+  "main": "main.js",
+  "license": "MIT",
+  "dependencies": {
+    "koffi": "3.5.0"
+  }
+}

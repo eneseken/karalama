@@ -1,0 +1,13 @@
+{
+  "name": "karalama-dev",
+  "private": true,
+  "description": "Geliştirme: npm install && npm start",
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "node node_modules/electron/install.js && cd app && npm install --omit=dev --no-audit --no-fund",
+    "start": "electron app"
+  },
+  "devDependencies": {
+    "electron": "45.6.2"
+  }
+}

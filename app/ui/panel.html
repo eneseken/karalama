@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'">
+<link rel="stylesheet" href="caveat.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<div class="shell" id="shell">
+  <aside class="side">
+    <div class="side-head">
+      <span class="title">Notlar</span>
+      <button class="icon-btn" id="newBtn" title="Yeni not (Ctrl+N)"></button>
+    </div>
+    <label class="search" id="searchBox"><span id="searchIcon"></span><input id="search" type="text" placeholder="Ara" spellcheck="false" autocomplete="off"></label>
+    <div class="notes" id="notes"></div>
+    <div class="side-foot">
+      <span class="foot-msg" id="footMsg">Kısayol</span>
+      <button class="keys" id="keys" title="Değiştirmek için tıkla"></button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="meta" id="meta"></div>
+    <textarea class="editor" id="editor" placeholder="Yazmaya başla…" spellcheck="false"></textarea>
+    <div class="toast" id="toast" hidden><span>Not silindi</span><button id="undo">Geri al</button></div>
+  </main>
+</div>
+<script src="ortak.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>
